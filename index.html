@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JejakLahan | Modul Ajar</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="logo" href="#home">JEJAK<span>LAHAN</span></a><button id="menu">☰</button><nav id="nav"><a href="#tujuan">Tujuan</a><a href="#materi">Materi</a><a href="#jelajah">Jelajah</a><a href="#aktivitas">Aktivitas</a><a href="#kuis">Kuis</a></nav></header>
+<section class="hero" id="home"><div><small>MODUL AJAR DIGITAL INTERAKTIF</small><h1>Jelajah Kehidupan<br><em>di Lahan Basah</em></h1><p>Kenali cara masyarakat hidup, bekerja, dan memanfaatkan lingkungan lahan basah dengan bijak.</p><a class="btn" href="#tujuan">Mulai Belajar →</a></div></section>
+<main>
+<section class="section"><small>SELAMAT DATANG, PENJELAJAH!</small><h2>Belajar dari kehidupan di sekitar air</h2><p>Lahan basah bukan hanya bentang alam yang dipenuhi air. Bagi masyarakat di sekitarnya, sungai, rawa, dan kawasan pasang surut merupakan bagian dari kehidupan sehari-hari. Modul ini mengajakmu mengenal aktivitas masyarakat dan pemanfaatan lingkungan.</p><div class="progress"><b>Progres belajarmu</b><strong id="pct">0%</strong><div><i id="bar"></i></div></div></section>
+<section class="section pale" id="tujuan"><small>01 · TUJUAN PEMBELAJARAN</small><h2>Apa yang akan kamu pelajari?</h2><div class="grid four"><article><b>01 · Mengenali</b><p>Menjelaskan pengertian dan contoh lingkungan lahan basah.</p></article><article><b>02 · Memahami</b><p>Mengidentifikasi aktivitas masyarakat di lahan basah.</p></article><article><b>03 · Menganalisis</b><p>Menjelaskan manfaat dan risiko pemanfaatan lingkungan.</p></article><article><b>04 · Menerapkan</b><p>Memilih tindakan untuk menjaga kelestarian lahan basah.</p></article></div></section>
+<section class="section" id="materi"><small>02 · MATERI INTI</small><h2>Kenali lingkungan lahan basah</h2><p>Pilih tab untuk membuka materi singkat.</p><div class="tabs"><button class="active" data-tab="definisi">Pengertian</button><button data-tab="sungai">Sungai</button><button data-tab="rawa">Rawa</button><button data-tab="pasang">Pasang surut</button></div><article class="panel" id="panel"></article></section>
+<section class="section dark" id="jelajah"><small>03 · JELAJAH KEHIDUPAN</small><h2>Sehari bersama masyarakat lahan basah</h2><p>Pilih kartu untuk mengetahui aktivitas masyarakat.</p><div class="grid three" id="cards"><button data-card="ikan">🎣<b>Menangkap ikan</b><span>Perikanan dan sumber pangan</span></button><button data-card="perahu">🛶<b>Transportasi air</b><span>Sungai sebagai jalur perjalanan</span></button><button data-card="tani">🌾<b>Bertani</b><span>Menyesuaikan kegiatan dengan air</span></button><button data-card="purun">🧺<b>Kerajinan purun</b><span>Memanfaatkan bahan alami</span></button><button data-card="pasar">🛍️<b>Perdagangan</b><span>Aktivitas ekonomi warga</span></button><button data-card="wisata">🌳<b>Wisata alam</b><span>Belajar dan menikmati alam</span></button></div><div class="detail" id="detail">👆 Pilih salah satu kartu aktivitas untuk melihat penjelasan.</div></section>
+<section class="section" id="aktivitas">
+<small>04 · AKTIVITAS BELAJAR</small>
+<h2>Misi Penjaga Lahan Basah</h2>
+<p class="activity-intro">Selesaikan dua misi berikut. Pilih tindakanmu, kumpulkan poin, dan lihat apakah kamu berhasil menjadi Penjaga Lahan Basah!</p>
+<div class="mission-grid">
+  <article class="mission-card">
+    <div class="mission-head"><span class="mission-tag">MISI 1 · PILIH TINDAKAN</span><span class="mission-icon">🌱</span></div>
+    <h3>Tindakan baik atau buruk?</h3>
+    <p>Baca kartu situasi, lalu tentukan apakah tindakan tersebut membantu menjaga lahan basah atau justru merusaknya.</p>
+    <div class="mission-status"><span id="sortCount">KARTU 1 DARI 6</span><b id="sortScore">Poin: 0</b></div>
+    <div class="mini-progress"><i id="sortBar"></i></div>
+    <div class="situation-card">
+      <span class="situation-label">SITUASI</span>
+      <div class="situation-emoji" id="sortEmoji">🗑️</div>
+      <h4 id="sortPrompt">Membuang sampah plastik ke sungai.</h4>
+      <p id="sortHint">Apa dampak tindakan ini bagi lingkungan?</p>
+    </div>
+    <div class="sort-actions">
+      <button class="sort-good" id="sortGood">🌿 Baik untuk lingkungan</button>
+      <button class="sort-bad" id="sortBad">⚠️ Merusak lingkungan</button>
+    </div>
+    <p class="feedback" id="sortFeedback" aria-live="polite">Pilih jawabanmu untuk melanjutkan.</p>
+    <button class="btn" id="sortNext" disabled>Kartu berikutnya →</button>
+    <div class="mission-result" id="sortResult" hidden></div>
+  </article>
+
+  <article class="mission-card">
+    <div class="mission-head"><span class="mission-tag">MISI 2 · SIMULASI KEPUTUSAN</span><span class="mission-icon">🧭</span></div>
+    <h3>Selamatkan Kampung Sungai</h3>
+    <p>Kamu menjadi ketua kelompok warga. Hadapi tiga masalah di kampung lahan basah dan pilih solusi terbaik.</p>
+    <div class="mission-status"><span id="storyCount">TANTANGAN 1 DARI 3</span><b id="storyScore">Poin: 0</b></div>
+    <div class="mini-progress"><i id="storyBar"></i></div>
+    <div class="story-card">
+      <span class="situation-label" id="storyLabel">MASALAH 1 · KEBERSIHAN SUNGAI</span>
+      <div class="story-emoji" id="storyEmoji">🚣</div>
+      <h4 id="storyQuestion">Sampah mulai menumpuk di tepi sungai. Apa yang akan kamu lakukan bersama warga?</h4>
+      <div class="story-choices" id="storyChoices">
+        <button type="button" data-story-choice="0">Mengadakan kerja bakti dan menyediakan tempat sampah.</button>
+        <button type="button" data-story-choice="1">Mendorong sampah ke tengah sungai agar tidak terlihat.</button>
+        <button type="button" data-story-choice="2">Membiarkan karena sungai akan membersihkannya sendiri.</button>
+      </div>
+    </div>
+    <p class="feedback" id="storyFeedback" aria-live="polite">Pilih keputusan yang menurutmu paling tepat.</p>
+    <button class="btn" id="storyNext" disabled>Tantangan berikutnya →</button>
+    <div class="mission-result" id="storyResult" hidden></div>
+  </article>
+</div>
+</section>
+<section class="section pale"><small>05 · REFLEKSI</small><h2>Hubungkan dengan kehidupanmu</h2><p>Apa satu kebiasaan yang bisa kamu lakukan untuk menjaga sungai, rawa, atau lingkungan perairan di sekitarmu?</p><textarea id="reflection" placeholder="Tuliskan refleksimu..."></textarea><button class="btn" id="save">Simpan refleksi</button><p id="reflectMsg" class="feedback"></p></section>
+<section class="section" id="kuis"><small>06 · EVALUASI PEMAHAMAN</small><h2>Kuis penjelajah lahan basah</h2><p>Jawab lima pertanyaan berikut dan lihat hasil belajarmu.</p><div class="quiz"><div class="qtop"><span id="qnum">PERTANYAAN 1 DARI 5</span><b id="score">Skor: 0</b></div><div class="qbar"><i id="qbar"></i></div><h3 id="question"></h3><div id="answers" class="stack"></div><p id="feedback" class="feedback"></p><button class="btn" id="next" disabled>Berikutnya →</button></div></section>
+<section class="section pale"><small>PANDUAN PENDIDIK</small><h2>Alur penggunaan modul</h2><div class="grid two"><article><b>1. Pendahuluan</b><p>Guru mengajak siswa berbagi pengalaman melihat sungai, rawa, atau aktivitas masyarakat di sekitarnya.</p></article><article><b>2. Eksplorasi materi</b><p>Siswa membaca materi dan membuka kartu aktivitas secara mandiri atau berkelompok.</p></article><article><b>3. Aktivitas dan diskusi</b><p>Siswa memasangkan aktivitas dan manfaat serta mendiskusikan skenario.</p></article><article><b>4. Evaluasi dan refleksi</b><p>Siswa mengerjakan kuis dan menuliskan tindakan menjaga lingkungan.</p></article></div><p><b>Asesmen:</b> kuis untuk pemahaman konsep, kegiatan memasangkan untuk menghubungkan aktivitas dan manfaat, serta refleksi untuk melihat kepedulian lingkungan.</p></section>
+</main><footer><b>JEJAKLAHAN · Kehidupan di Lahan Basah</b><p>Disusun oleh Nadya Alika Rismaya dan Rahma Anzalina · Kelompok 25</p></footer><script src="script.js"></script></body></html>
